@@ -1,0 +1,6 @@
+{
+  "name": "Kamronov BTC",
+  "description": "Professional cryptocurrency and global stock trading terminal, multi-currency wallet (BTC, TON, USD, RUB), P2P transfers by ID, and real-time market analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
